@@ -21,7 +21,7 @@ spec:
         - containerPort: 7687
         env:
         - name: NEO4J_AUTH
-          value: "neo4j/password123"
+          value: "neo4j/N3o4j_Secure_2026"
         resources:
           limits:
             memory: "1536Mi"
